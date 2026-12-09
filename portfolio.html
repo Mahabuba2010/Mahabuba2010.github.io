@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio - About Me</title>
+</head>
+<body>
+  <style> /* বেসিক সেটআপ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  line-height: 1.6;
+  padding: 30px 15px;
+}
+
+/* অপ্রয়োজনীয় hr লাইন হাইড করা */
+hr {
+  display: none;
+}
+
+/* সব সেকশনকে মাঝখানে সুন্দর কার্ড আকারে রাখা */
+header, section, footer {
+  max-width: 750px;
+  margin: 0 auto 25px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* হেডার ডিজাইন */
+header {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: #ffffff;
+  text-align: center;
+  padding: 45px 25px;
+}
+
+header h1 {
+  font-size: 2.3rem;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+header p {
+  font-size: 1.05rem;
+  margin: 5px 0;
+  opacity: 0.95;
+}
+
+/* সেকশন শিরোনাম */
+section h2 {
+  color: #4f46e5;
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+section p {
+  color: #4b5563;
+  font-size: 1rem;
+}
+
+/* লিস্ট আইটেম ডিজাইন (Education & Skills) */
+ul {
+  list-style: none;
+}
+
+ul li {
+  background-color: #f8fafc;
+  margin-bottom: 10px;
+  padding: 12px 16px;
+  border-left: 4px solid #7c3aed;
+  border-radius: 6px;
+  color: #374151;
+}
+
+ul li:last-child {
+  margin-bottom: 0;
+}
+
+/* ফুটার বা কন্টাক্ট সেকশন */
+footer {
+  background-color: #1e293b;
+  color: #f8fafc;
+  text-align: center;
+}
+
+footer h2 {
+  color: #ffffff;
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+footer p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+footer a {
+  color: #a78bfa;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+footer a:hover {
+  color: #ddd6fe;
+  text-decoration: underline;
+}
+
+/* মোবাইল ডিভাইসের জন্য রেসপন্সিভ */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  header, section, footer {
+    padding: 20px;
+  }
+}
+</style>
+
+  <!-- Header & Basic Info -->
+  <header>
+    <h1> Mahabuba Hossain Mukta</h1>
+    <p><strong>Profession:</strong> Student </p>
+    <p><strong>Location:</strong>  Mirpur 11 ,Dhaka, Bangladesh</p>
+    <hr>
+  </header>
+
+  <!-- About Me -->
+  <section>
+    <h2>About Me</h2>
+    <p>
+      Hello! This is me Mahabuba Akter Mukta. I am passionate about learning new things and working with technology. 
+      Currently, I am learning web development and building my personal projects.
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section>
+    <h2>Education</h2>
+    <ul>
+      
+      <li><strong>HSC:</strong> Govt. Bangla College (2026)</li>
+      <li><strong>SSC:</strong> Govt. Progati High School (2026)</li>
+    </ul>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2>My Skills</h2>
+    <ul>
+      <li>HTML & Basic Web Design</li>
+      <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+      <li>Communication & Problem Solving</li>
+    </ul>
+  </section>
+
+  <!-- Hobbies & Interests -->
+  <section>
+    <h2>Hobbies & Interests</h2>
+    <p>Reading books, traveling, coding, and photography.</p>
+  </section>
+
+  <!-- Contact Information -->
+  <footer>
+    <hr>
+    <h2>Contact Me</h2>
+    <p><strong>Email:</strong> <a href="mailto:example@gmail.com">mahabubahossainmukta@gmail.com </a></p>
+    <p><strong>Phone:</strong> +880 1323842822</p>
+    <p><strong>GitHub:</strong> <a href="https://github.com" target="_blank">My GitHub Profile</a></p>
+  </footer>
+
+</body>
+</h
