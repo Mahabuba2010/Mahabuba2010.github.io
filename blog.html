@@ -1,48 +1,249 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  </head>
-  <body>
-    <!-- nav bar start -->
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="index.html">Simply </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="portfolio.html">portfolio</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="blog.html"> Blog</a>
-                            <a class="nav-link" href="contact.html"> contact</a>
-                            </li>
-                        
-                       
-                        
-                    </ul>
-                </div>
-            </div>
-        </nav>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Children’s Hope Journal</title>
+</head>
+<body>
+    <style> /* বেসিক রিসেট এবং ফন্ট সেটআপ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+  line-height: 1.7;
+}
 
+/* অপ্রয়োজনীয় hr লাইন হাইড করার জন্য (কার্ড ডিজাইনের কারণে আর দরকার নেই) */
+hr {
+  display: none;
+}
 
+/* হেডার সেকশন */
+header {
+  background: linear-gradient(135deg, #006d77, #2a9d8f);
+  color: #ffffff;
+  text-align: center;
+  padding: 50px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
 
-     <!-- nav bar end -->
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
 
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* মেইন কন্টেইনার */
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* প্রতিটি জার্নাল কার্ড */
+article {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 35px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  border-left: 5px solid #2a9d8f;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden; /* ফ্লোট করা ইমেজ ঠিক রাখার জন্য */
+}
+
+article:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* আর্টিকেলের শিরোনাম */
+article h2 {
+  color: #006d77;
+  font-size: 1.45rem;
+  margin-bottom: 18px;
+  line-height: 1.4;
+}
+
+/* ছবি স্টাইলিং */
+article img {
+  float: left;
+  width: 240px;
+  height: 240px;
+  object-fit: cover; /* ছবি চ্যাপ্টা না হয়ে সুন্দরভাবে ফিট হবে */
+  border-radius: 10px;
+  margin: 0 25px 15px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* গল্পের প্যারাগ্রাফ */
+article p {
+  margin-bottom: 15px;
+  text-align: justify;
+  color: #4a4a4a;
+  font-size: 1rem;
+}
+
+/* একদম নিচের Student Name ও Field অংশ */
+article p:last-of-type {
+  clear: both; /* ছবির নিচে নামিয়ে আনার জন্য */
+  background-color: #edf6f9;
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin-top: 20px;
+  margin-bottom: 0;
+  font-size: 0.95rem;
+  color: #1d3557;
+  text-align: left;
+}
+
+article p:last-of-type strong {
+  color: #006d77;
+}
+
+/* ফুটার সেকশন */
+footer {
+  background-color: #1d3557;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 50px;
+  font-size: 0.95rem;
+}
+
+/* মোবাইল ডিভাইসের জন্য রেসপন্সিভ ডিজাইন */
+@media (max-width: 650px) {
+  header h1 {
+    font-size: 1.9rem;
+  }
+
+  article {
+    padding: 20px;
+  }
+
+  article img {
+    float: none;
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 320px;
+    margin: 0 0 20px 0;
+  }
+
+  article p {
+    text-align: left;
+  }
+}
+</style>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h1>The Children’s Hope Journal</h1>
+        <p>Stories of Resilience, Education, and Achievement by Our Students</p>
+       
+        <hr>
+    </header>
+
+    <!-- Main Journal Section -->
+    <main>
+
+        <!-- Journal 1: Lubna's Story -->
+        <article>
+            <h2>1. From Adversity to KPMG: Lubna's Journey to Becoming a Chartered Accountant</h2>
+            <img src="lubna.jpg" alt="Lubna's Photo" width="300">
+            <p>
+                Lubna always wanted to be an accountant. She received her sponsorship at a crucial time when her father, who was the only household earner, passed away. The family had no choice but to migrate to their village home, leaving behind Lubna at her relative's house when she was only 12 years old. Through her sponsorship she not only received financial support but more importantly psychological support from Children’s Hope support services.
+            </p>
+            <p>
+                Lubna successfully finished school and college education and finally completed her graduation with a first class in Business Studies, all with the help of the sponsorship program. Children's Hope sponsorship program also enabled her to secure a placement at a Chartered Accountancy firm KPMG. There she has done well, finishing all in-service courses successfully and within a year she is expected to be a fully qualified Chartered Accountant, which is her ultimate career destination point.
+            </p>
+            <p><strong>Student Name:</strong> Lubna | <strong>Achievement:</strong> First Class in Business Studies, Trainee at KPMG</p>
+        </article>
+
+        <hr>
+
+        <!-- Journal 2 -->
+        <article>
+            <h2>2.Shahadat Hossain - Children's Hope found employment for me as Development Officer at a local industry.</h2>
+            <img src="shahadat hossain.jpg" alt="Shahadat's Photo" width="300">
+            <p>From an early age I have been involved in contributing to the overall family income whilst simultaneously continuing my school education. Managing both tasks was not easy.  This was when Children's Hope came forward and sponsored me at the age of 13.  Sponsorship has removed a huge burden from my shoulders because the organisation was not only supporting my education cost, but also helping my family, both in terms of total healthcare as well as other support. With the help of Children's Hope education support, for about 11 years, I have successfully completed my school, college and university education. Following my graduation in finance I was seeking a suitable employment, once again  Children's Hope was there for me to help me take another step in my career development. Children's Hope found employment for me as a Development Officer at a local industry. I have been working there for the last 11 years and gradually I have been promoted to managerial level.  I now earn enough money and my family are all well off as a result. Today I have stamped out poverty from our daily life and Children's Hope has been the catalyst for my success." Shahadat Hossain
+               
+            </p>
+            
+            <p><strong>Student Name:</strong> Shahadat Hossain  | <strong>Field:</strong> Development Officer</p>
+        </article>
+
+        <hr>
+
+        <!-- Journal 3 -->
+        <article>
+            <h2>3.From the confines of a tiny tea stall, Shamsuddin long dreamed of setting up something bigger</h2>
+            <img src="shamsu.jpg" alt="Sadia's Photo" width="300">
+            <p>From the confines of a tiny tea stall, Shamsuddin long dreamed of setting up something bigger; a corner grocery shop to provide more security for the future of his disabled child, Rabuil, and to fund a move away from the slum dwelling without electricity in which he and his family of six lived in. But he never managed to get very far due to lack of available finance. Children’s Hope, who had provided nutrition, healthcare and other assistance to Rabuil in the past, awarded him a further grant of US$257 (£210) towards his total investment, which has at last enabled him to set up the shop. Soon his business started to generate the extra cash needed to relocate his family to more secure accommodation, where there is more room and the roof doesn’t leak in the monsoon.
+                
+            </p>
+            <p><strong>Student Name:</strong> Shamsuddin | <strong>Field:</strong> Grocery Seller</p>
+        </article>
+
+        <hr>
+        <article>
+            <h2>4.Mohammad Shirajul Islam - Sustainable Livelihood Development Programme </h2>
+            <img src="sirajul.jpg" alt="Rafi's Photo" width="300">
+            <p>
+               Mohammad Shirajul Islam is the father of sponsored child Soma Islam, now 19, he is the only wage earner in his family of five. When she was 15, he was running a tea stall when, without warning or compensation, the local authority bulldozed his and other roadside small businesses to make way for new road construction works. Overnight his business and stock were wiped out and he found himself without any income for his family. Under the hardship criteria he received US$580 (£470) as a sustainable grant to set up a fresh tea stall.  This fast track response in providing financial support was very welcome – it meant he could set up the new stall in a safer place and make good profits from the stall in order to help his family with the minimum of disruption to their lives.
+            </p>
+            <p><strong>Student Name:</strong> Mohammad Shirajul Islam  | <strong>Field:</strong>Tea vendor। </p>
+        </article>
+
+        <hr>
+
+        <!-- Journal 5 -->
+        <article>
+            <h2>5.I am Mamun Hossen. I am a 24 years old Honors student studying Management at Dhaka College. </h2>
+            <img src="mamun.jpg" alt="Nusrat's Photo" width="300">
+            <p>
+             I am Mamun Hossen. I am a 24 years old Honors student studying Management at Dhaka College. I joined Children’s Hope when I was in class 6 at Bauniabandh Ideal High School. The charity’s home visit service enabled me to discuss issues, which are otherwise difficult to discuss in a home environment, such as health and emotional matters. Bringing the service into the family home also gives my parents the opportunity to highlight any concerns they may have, including financial problems, on a one-to-one basis. Home visits have set up close communication between us, which has been helpful. 
+            </p>
+            <p><strong>Student Name:</strong> Mamun Hossen| <strong>Role:</strong>Studying Managaement at Dhaka College</p>
+        </article>
+
+        <hr>
+
+        <!-- Journal 6 -->
+        <article>
+            <h2>6.I leave Sanjida in respite care when I am at work, meaning I worry less. </h2>
+            <img src="sanjida.jpg" alt="Farhana's Photo" width="300">
+            <p>“My daughter is Sanjita, who is now 18-years-old. Her father is not alive. This care facility has been a wonderful help for me. Before, I had to leave Sanjita at home on her own because, as a single parent, I had to go to work at a doctor’s surgery as a support worker. All Sanjita was able to do was watch TV, she couldn’t make friends and felt incredibly lonely.  Of course I still have to work, but leaving Sanjita under respite care while I am at work means I worry less. Sanjita can chat with other children and makes friends. She is a lot happier.”
+                
+            </p>
+            <p><strong>Student Name:</strong>  Sanjida | <strong>Field:</strong> Disable Girl </p>
+        </article>
+
+        <hr>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 The Children’s Hope Journal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
 
 
     
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-  </body>
-</html>
