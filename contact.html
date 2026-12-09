@@ -3,24 +3,310 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>web layout</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Contact Us - Children's Hope</title>
+    <!-- Google Font -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header Section */
+        header {
+            background: linear-gradient(135deg, #2b8a3e, #51cf66);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1100px;
+            margin: -40px auto 50px;
+            padding: 0 20px;
+        }
+
+        .contact-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        /* Left Side: Contact Information */
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+            background: #1e293b;
+            color: white;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .contact-info h2 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #51cf66;
+        }
+
+        .contact-info p {
+            color: #cbd5e1;
+            margin-bottom: 30px;
+            font-size: 0.95rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+        }
+
+        .info-item i {
+            font-size: 1.3rem;
+            color: #51cf66;
+            margin-right: 15px;
+            margin-top: 5px;
+        }
+
+        .info-item h4 {
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        .info-item span {
+            font-size: 0.9rem;
+            color: #cbd5e1;
+        }
+
+        /* Social Links */
+        .social-links {
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: inline-block;
+            width: 38px;
+            height: 38px;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            text-align: center;
+            line-height: 38px;
+            border-radius: 50%;
+            margin-right: 10px;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background: #51cf66;
+            color: #1e293b;
+        }
+
+        /* Right Side: Contact Form */
+        .contact-form {
+            flex: 1.5;
+            min-width: 320px;
+            padding: 40px;
+        }
+
+        .contact-form h2 {
+            font-size: 1.8rem;
+            color: #1e293b;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #475569;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #2b8a3e;
+            box-shadow: 0 0 0 3px rgba(43, 138, 62, 0.15);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            height: 120px;
+        }
+
+        .btn-submit {
+            background: #2b8a3e;
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+            width: 100%;
+        }
+
+        .btn-submit:hover {
+            background: #237032;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .contact-info, .contact-form {
+                padding: 30px 20px;
+            }
+        }
+    </style>
 </head>
 <body>
-    <!-- nav section start -->
-     <header>
-            <nav>
-                <!-- nav-logo start -->
-                 <div class="nav-logo"> img </div>
-                 <!-- nav logo end -->
-                  <div class="nav-link"> link </div>
-                  <!-- nav link end -->
-                </nav>
 
+    <!-- Header -->
+    <header>
+        <h1>Children's Hope</h1>
+        <p>Building a brighter future for every child. Have questions about admissions or programs? Reach out to us!</p>
+    </header>
 
+    <!-- Contact Section -->
+    <div class="container">
+        <div class="contact-wrapper">
+            
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <div>
+                    <h2>Get in Touch</h2>
+                    <p>We would love to hear from parents, students, and well-wishers. Feel free to visit or contact us anytime.</p>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Our Office</h4>
+                            <span>Mohammadpur Dhaka-1205</span>
+                        </div>
+                    </div>
 
-     </header>
-     <!-- nav section end -->
-    
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone Number</h4>
+                            <span>+880 17********</span>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Address</h4>
+                            <span>info@childrenshope.edu.bd</span>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Office Hours</h4>
+                            <span>Sun - Thu: 8:00 AM - 5:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Icons -->
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Parent / Student Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="e.g. 017XXXXXXXX" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email (optional)">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message / Inquiry *</label>
+                        <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 Children's Hope Institute. All Rights Reserved.
+    </footer>
+
 </body>
 </html>
